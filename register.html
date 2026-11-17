@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <img src="img/2017-01-07.jpg" class="bg">
+    
+    <div class="login-container">
+        <div class="div4">
+            <form action="register_process.php" method="POST">
+               <h2>Registration</h2>
+               <p style="text-align: center; color: #666; margin-bottom: 20px;">Create your account to access the leave system.</p>
+               
+               <div class="form-group">
+                   <label>Full Name:</label>
+                   <input type="text" name="full_name" placeholder="Enter your full name" required>
+               </div>
+
+               <div class="form-group">
+                   <label>Matric No.:</label>
+                   <input type="text" name="user_matric" placeholder="10101010" required>
+               </div>
+
+               <div class="form-group">
+                   <label>University Email:</label>
+                   <input type="email" name="user_email" placeholder="example@usm.my" required>
+               </div>
+
+               <div class="form-group">
+                   <label>Password:</label>
+                   <input type="password" name="user_password" placeholder="Create a password" style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; margin-top: 8px; margin-bottom: 20px;" required>
+               </div>
+               
+               <button type="submit" class="btn2">Register Now</button>
+            </form>
+
+            <div class="login-footer">
+                <p style="font-size: 14px; color: #666;">Already have an account? <a href="login.html">Login here</a></p>
+                <hr style="margin: 15px 0; border: 0; border-top: 1px solid #eee;">
+                <a href="index.html">Back to Home</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
